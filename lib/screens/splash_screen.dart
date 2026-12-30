@@ -10,10 +10,11 @@ class SplashScreen extends StatefulWidget {
 }
 
 class _SplashScreenState extends State<SplashScreen> {
+  static const Duration splashDuration = Duration(seconds: 2);
   @override
   void initState() {
     super.initState();
-    Future.delayed(const Duration(seconds: 2), () {
+    Future.delayed(splashDuration, () {
       if (!mounted) return;
       Navigator.pushReplacement(
         context,
