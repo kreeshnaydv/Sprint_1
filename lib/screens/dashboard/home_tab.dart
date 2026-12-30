@@ -34,7 +34,7 @@ class HomeTab extends StatelessWidget {
         shrinkWrap: true, physics: const NeverScrollableScrollPhysics(),
         itemCount: DummyData.stats.length,
         gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-          crossAxisCount: 2, mainAxisSpacing: 12, crossAxisSpacing: 12, childAspectRatio: 1.35),
+          crossAxisCount: 2, mainAxisSpacing: 12, crossAxisSpacing: 12, childAspectRatio: 1.0),
         itemBuilder: (_, i) {
           final item = DummyData.stats[i];
           return Card(child: Padding(padding: const EdgeInsets.all(14), child: Column(
