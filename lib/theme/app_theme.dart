@@ -1,4 +1,4 @@
-
+import 'package:google_fonts/google_fonts.dart';
 
 import 'package:material_ui/material_ui.dart';
 
@@ -17,7 +17,7 @@ class AppTheme {
       useMaterial3: true,
       colorScheme: scheme.copyWith(primary: green, secondary: const Color(0xFF8BC34A)),
       scaffoldBackgroundColor: background,
-      fontFamily: 'Poppins',
+      textTheme: GoogleFonts.poppinsTextTheme(),
       appBarTheme: const AppBarTheme(
         backgroundColor: background,
         foregroundColor: Color(0xFF18351D),
